@@ -7,8 +7,16 @@
 
 
 ## contents
-
+<details>
+<summary>Click to expand</summary>
+```text
 G_CS_AI
-| PythonFundamentals
-|   | fundamentals1.py
-|
+├── DSA
+│   ├── threeSum
+│   └── twoSum
+│       └── twosum.py
+├── PythonFundamentals
+│   └── fundamentals1.py
+└── readme.md
+```
+</details>
