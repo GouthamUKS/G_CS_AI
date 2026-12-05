@@ -9,14 +9,17 @@
 ## contents
 <details>
 <summary>Click to expand</summary>
+
 ```text
+
 G_CS_AI
 ├── DSA
 │   ├── threeSum
 │   └── twoSum
 │       └── twosum.py
-├── PythonFundamentals
-│   └── fundamentals1.py
+├── pythonFundamentals
+│   └── fundamentals01.py
 └── readme.md
+
 ```
 </details>
