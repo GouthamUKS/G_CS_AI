@@ -31,7 +31,7 @@ Constraints:
 
 class Solution():
     def twoSum(self, nums: list[int], target: int):
-        memory = {} # initialise a hasmap in this case an empty dictionary.
+        memory = {} # initialise a hashmap in this case an empty dictionary.
         for index, number in enumerate(nums):
             difference = target - number # (need is x + y = target, x = target - y)
             if difference in memory: # if x is in dictionary
