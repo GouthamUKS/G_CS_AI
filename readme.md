@@ -14,12 +14,30 @@
 
 G_CS_AI
 ├── DSA
-│   ├── threeSum
-│   └── twoSum
-│       └── twosum.py
+│   ├── BigO.excalidraw
+│   ├── arraysAndHashing
+│   │   ├── arraysAndHashing.md
+│   │   ├── containsDuplicate
+│   │   │   ├── containsDuplicate.py
+│   │   │   └── repeatedEntryCheck.py
+│   │   ├── twoSum
+│   │   │   ├── pairSumLookup.py
+│   │   │   └── twosum.py
+│   │   └── validAnagram
+│   │       └── validAnagram.py
+│   └── threeSum
+├── mathForCS
+│   └── mathsforCS.md
+├── osCmds
+│   └── oscmds.md
 ├── pythonFundamentals
-│   └── fundamentals01.py
+│   ├── fundamentals01.py
+│   └── pythonDataTypes.excalidraw
 └── readme.md
 
 ```
 </details>
+
+# DSA
+
+## Arrays and Hashing
