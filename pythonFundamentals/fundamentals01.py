@@ -63,9 +63,24 @@ single dictionary
 """
 
 movies_list = {
-    "title": "dark knight", "year": 2008,
-    "title": "interstellar", "year": 2014
+    "dark knight": 2008,
+    "interstellar": 2014
     }
 
 
 print(movies_list["dark knight"])
+
+# Input Output module
+
+age, name, grade = input("enter your age, name, grade: ").split()
+
+age = int(age)
+name = name
+grade = grade
+
+print("your age:", age)
+
+print("your name:", name)
+
+
+print("your grade:", grade)
