@@ -35,20 +35,3 @@ if __name__ == "__main__":
     for nums, expected in test_cases:
         actual = sol.containsDuplicate(nums)
         print(f"nums={nums} -> actual={actual}, expected={expected}, match={actual == expected}")
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-

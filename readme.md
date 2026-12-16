@@ -6,7 +6,7 @@
     3. eventually build a learning resource of my learning
 
 
-## contents
+## Contents
 <details>
 <summary>Click to expand</summary>
 
