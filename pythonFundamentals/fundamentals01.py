@@ -3,49 +3,87 @@
 
 print("Hello, World!")
 
+print("      *       ")
+print("     * *       ")
+print("    *   *       ")
+print("   *     *      ")
+print("  *********       ")
+
+print("  /\\ ")
+print(" /  \\ ")
+print("/____\\")
+print("| [] |")
+
+# Use \\ twice to get it once since it's a built in key
 # Python data types:
+# print("\") - this still runs but shows an error
+print("\\") 
 
-# String
+print("*" * 10) # prints * 10 times (variable * n)
 
+"""
+New lines and joining lines
+"""
+
+print("Manjula, \n Goutham") # \n is used to print in new line
+print("Manjula", end = " ") # use end = "" to keep the output in a single line add space between " ".
+print("Goutham") #because of the previous end = " " this line gets printed with the previous line
+
+# Data Type
 name = "Goutham" # This is a string, keyword = str
 age = 27 # This is an integer, keyword = int
 height = 5.8 # This is a float, keyword = float
 is_single = True # This is a boolean, keyword = bool
 
-print(name)
+print(name, "is", age )
 print(age)
 print(type(name))
-print(height)
+print(name, "is", height,"Ft tall")
+print(f"{name} is {height}Ft tall") # used F string to remove space
 print(is_single)
 
 print(f"{name} is {age} years old")
 
-# # Let's write a function
+# values in variables can change
+Goutham = 26
+Goutham = Goutham + 1  
+Goutham -= 2
+print(Goutham)
 
-def person():
-    name = "Goutham" # This is a string, keyword = str
-    age = 27 # This is an integer, keyword = int
-    height = 5.8 # This is a float, keyword = float
-    is_single = True # This is a boolean, keyword = bool
-    while True:
-        print(f"{name} is {age} years young.")
-        answer = input("is Goutham single? y/n ").strip().lower()
-        if answer == "y":
-            if is_single:
-                print("Correct")
-                break
-            else:
-                print("Wrong")
-        elif answer == "n":
-            if not is_single:
-                print("Correct")
-                break
-            else:
-                print("Wrong! Try again")
-        else:
-            print("wrong, try y or n")    
-        # break
-person()
+a = "milk"
+b = "banana"
+
+a, b = b, a
+
+print(a, b)
+
+
+# # Let's write a function with input
+
+# def person():
+#     name = "Goutham" # This is a string, keyword = str
+#     age = 27 # This is an integer, keyword = int
+#     height = 5.8 # This is a float, keyword = float
+#     is_single = True # This is a boolean, keyword = bool
+#     while True:
+#         print(f"{name} is {age} years young.")
+#         answer = input("is Goutham single? y/n ").strip().lower()
+#         if answer == "y":
+#             if is_single:
+#                 print("Correct")
+#                 break
+#             else:
+#                 print("Wrong")
+#         elif answer == "n":
+#             if not is_single:
+#                 print("Correct")
+#                 break
+#             else:
+#                 print("Wrong! Try again")
+#         else:
+#             print("wrong, try y or n")    
+#         # break
+# person()
 
 
 """
@@ -72,15 +110,15 @@ print(movies_list["dark knight"])
 
 # Input Output module
 
-age, name, grade = input("enter your age, name, grade: ").split()
+# age, name, grade = input("enter your age, name, grade: ").split()
 
-age = int(age)
-name = name
-grade = grade
+# age = int(age)
+# name = name
+# grade = grade
 
-print("your age:", age)
+# print("your age:", age)
 
-print("your name:", name)
+# print("your name:", name)
 
 
-print("your grade:", grade)
+# print("your grade:", grade)

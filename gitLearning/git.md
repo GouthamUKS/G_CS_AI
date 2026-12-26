@@ -18,3 +18,8 @@ git clone -b <branch> <github url>
 
 ```
 
+```
+git status
+```
+
+
