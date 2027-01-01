@@ -57,6 +57,20 @@ a, b = b, a
 
 print(a, b)
 
+print(0.1 + 0.2) # 0.30000000000000004
+
+print(int(0.1 + 0.2)) # 0
+
+age_text = "27"
+new_age = int(age_text) + 1 # if 27 is a word python raises value error
+print(new_age)
+
+# print("I am " + 27) you can't add sting to int
+print("I am", 27)
+# However you can
+print("I am " + str(27))
+
+
 
 # # Let's write a function with input
 

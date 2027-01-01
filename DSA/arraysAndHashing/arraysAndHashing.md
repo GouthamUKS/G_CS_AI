@@ -68,3 +68,5 @@ frame_rates = arr.array("d", [23.976, 24.00, 25.00, 29.98, 30.00])
 print(frame_rates)
 print(frame_rates.typecode)  # d
 print(frame_rates.itemsize)
+
+start_address + index * slot_size
